@@ -1,0 +1,153 @@
+{
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+ "evidence": {
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+  "inputs": {
+   "description": "Extract Sharp, Flowise and Node.js package data from container images and SBOMs offline, by CompleteTech LLC.",
+   "icon_sha256": "f4b0fc46c4f26f69b0f91ca321f08447ecf4d05a6a78e95c9b8189c3e29b5815",
+   "language": "Python",
+   "license": "AGPL-3.0",
+   "override_sha256": "7db3625ae4dbbf5f3cd5c141888c85ab64ab88c55dcc54b02f99848607f79973",
+   "owner": "CompleteTech-Security",
+   "repo": "container-package-inventory",
+   "topics": [
+    "cli",
+    "docker",
+    "inventory",
+    "oci",
+    "offline",
+    "python",
+    "sbom",
+    "security",
+    "security-audit",
+    "security-tools",
+    "software-supply-chain"
+   ],
+   "type": "security-check",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "63f5c25d84ae89d6660470c5f3c6ff4e156b9554cc3b2a2fe0c3117b77ff0329"
+   },
+   "docs/images/banner.png": {
+    "sha256": "301191c1bd6c9dffb11c48ce72fa7ff6d322d10c2feeb6c0bec1a1e7f4921ba4"
+   },
+   "docs/images/card.svg": {
+    "sha256": "3f9c6e474e8340d510eecc6fcd4a4233b4ea2327138c2def31e332c70672a157"
+   },
+   "docs/images/overview-light.png": {
+    "sha256": "e26202d8cdf7fa3570b2b9c8f51ac4eb9d20e1799556188347d2c3b156e042f0"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "98c017d98e5e4bab22ba80d09f74f4de73edb9273d4ceefcd9becac96106132b",
+ "inputs": {
+  "description": "Extract Sharp, Flowise and Node.js package data from container images and SBOMs offline, by CompleteTech LLC.",
+  "icon_sha256": "f4b0fc46c4f26f69b0f91ca321f08447ecf4d05a6a78e95c9b8189c3e29b5815",
+  "language": "Python",
+  "license": "AGPL-3.0",
+  "override_sha256": "7db3625ae4dbbf5f3cd5c141888c85ab64ab88c55dcc54b02f99848607f79973",
+  "owner": "CompleteTech-Security",
+  "repo": "container-package-inventory",
+  "topics": [
+   "cli",
+   "docker",
+   "inventory",
+   "oci",
+   "offline",
+   "python",
+   "sbom",
+   "security",
+   "security-audit",
+   "security-tools",
+   "software-supply-chain"
+  ],
+  "type": "security-check",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 161138,
+   "chips": [
+    {
+     "box": [
+      520,
+      235.8,
+      214.7,
+      38
+     ],
+     "kind": "key",
+     "source": "override",
+     "text": "No image execution"
+    },
+    {
+     "box": [
+      746.7,
+      235.8,
+      96.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "meta",
+     "text": "Python"
+    },
+    {
+     "box": [
+      854.8,
+      235.8,
+      254.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "license",
+     "text": "AGPL-3.0 or commercial"
+    }
+   ],
+   "fingerprint": "98c017d98e5e4bab22ba80d09f74f4de73edb9273d4ceefcd9becac96106132b",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1433699811,
+   "scale": 2,
+   "sha256": "301191c1bd6c9dffb11c48ce72fa7ff6d322d10c2feeb6c0bec1a1e7f4921ba4"
+  },
+  "card.svg": {
+   "bytes": 31151,
+   "fingerprint": "98c017d98e5e4bab22ba80d09f74f4de73edb9273d4ceefcd9becac96106132b",
+   "repository_id": 1433699811,
+   "sha256": "3f9c6e474e8340d510eecc6fcd4a4233b4ea2327138c2def31e332c70672a157"
+  }
+ },
+ "provenance": {
+  "fingerprint": "98c017d98e5e4bab22ba80d09f74f4de73edb9273d4ceefcd9becac96106132b",
+  "first_run_at": "2026-12-28T23:45:44Z",
+  "last_changed_at": "2026-12-28T23:45:44Z",
+  "last_run_at": "2026-12-28T23:45:44Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "docs/images/banner.png",
+   "docs/images/card.svg",
+   "docs/images/overview-light.png"
+  ],
+  "target": {
+   "id": "CompleteTech-Security/container-package-inventory",
+   "kind": "repo"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

@@ -1,19 +1,26 @@
+<!-- showcase:banner:start -->
 <p align="center">
-  <img src="docs/images/banner.png" alt="oci-runtime-inventory by CompleteTech LLC" width="100%">
+  <img src="docs/images/banner.png" alt="container-package-inventory by CompleteTech LLC" width="100%">
 </p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**CompleteTech Security** · [All checkers](https://github.com/CompleteTech-Security) · [Licensing](LICENSING.md) · [Security](SECURITY.md)
+<!-- showcase:nav:end -->
 
 <p align="center">
-  <a href="https://github.com/CompleTetech-Security/oci-runtime-inventory/actions"><img src="https://img.shields.io/github/actions/workflow/status/CompleTetech-Security/oci-runtime-inventory/tests.yml?label=tests" alt="Tests"></a>
+  <a href="https://github.com/CompleteTech-Security/container-package-inventory/actions"><img src="https://img.shields.io/github/actions/workflow/status/CompleteTech-Security/container-package-inventory/tests.yml?label=tests" alt="Tests"></a>
   <img src="https://img.shields.io/badge/python-3.10%2B-1E3A8A" alt="Python 3.10+">
   <img src="https://img.shields.io/badge/dependencies-none-067647" alt="No runtime dependencies">
   <a href="LICENSING.md"><img src="https://img.shields.io/badge/license-AGPL--3.0%20%7C%20commercial-64748B" alt="AGPL-3.0 or commercial license"></a>
 </p>
 
-# oci-runtime-inventory
+# container-package-inventory
 
 **Offline, bounded package inventory for local OCI-layout and Docker-save archives and supported SBOM JSON.**
 
-oci-runtime-inventory is a standalone Python 3.10+ standard-library script. It
+container-package-inventory is a standalone Python 3.10+ standard-library script,
+`oci_runtime_inventory.py`. It
 reads explicit local evidence and records which Sharp, Flowise,
 flowise-components and Node.js package metadata it can observe, together with
 the digests, coverage and limits behind each observation. It is optional
@@ -348,3 +355,29 @@ network dependency is introduced.
 - [BRAND_ASSETS.md](BRAND_ASSETS.md): brand policy. CompleteTech LLC names and
   logos, including the artwork in `docs/images`, are not covered by the code
   license.
+
+## Licensing
+
+<!-- showcase:license -->
+<!-- showcase:license:sha256=63a145a371940e302378f05cdb589e95010127c3583671a7e691eb9db5a329a3 -->
+<!-- showcase:license:body:start -->
+Available under the GNU AGPL-3.0 or a commercial license; see `LICENSE` and `LICENSING.md`.
+<!-- showcase:license:body:end -->
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
