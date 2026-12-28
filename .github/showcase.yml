@@ -1,0 +1,5 @@
+for: CompleteTech-Security/container-package-inventory
+subtitle: Package metadata from images and SBOMs, nothing executed
+chips:
+  key:
+  - No image execution

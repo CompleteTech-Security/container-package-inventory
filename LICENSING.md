@@ -1,6 +1,6 @@
 # Licensing
 
-oci-runtime-inventory uses the same licensing model as
+container-package-inventory uses the same licensing model as
 [CompleteTech LLC's php2shell-check](https://github.com/completetech-security/php2shell-check):
 GNU AGPL-3.0 or a separate commercial license from CompleteTech LLC.
 
